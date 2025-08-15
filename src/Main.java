@@ -20,7 +20,7 @@ public class Main {
             }
             System.out.println("ebob:" + ebob);
         }else
-            while (sayac <= n1) {
+            while (sayac <= n2) {
                 sayac++;
                 if ((n1 % sayac == 0) && (n2 % sayac == 0)) {
                     ebob = sayac;
